@@ -1,2 +1,3 @@
-# Terraform
-Terrform hashicorp files | VM creation | Security group | 
+# Mastering Terraform with Amazon Web Services (AWS)
+
+Kindly refer to this repository: https://github.com/kbindesh/terraform-masterclass
